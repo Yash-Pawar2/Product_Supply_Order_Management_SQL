@@ -1,0 +1,201 @@
+ProductID,ProductName,Category,SupplierID,Quantity,PerUnitPrice,TotalPrice
+1,Pro Laptop Bag,Bags,14,335,441.25,147818.75
+2,Deluxe Highlighter,Stationery,56,115,317.88,36556.2
+3,Premium Water Colour Set,Art,50,359,806.66,289590.94
+4,Eco Brush Set,Art,60,9,715.39,6438.51
+5,Classic Sling Bag,Bags,13,517,1155.78,597538.26
+6,Deluxe Pen,Stationery,17,52,214.03,11129.56
+7,Pro Paper Ream,Office,3,18,1413.95,25451.1
+8,Eco Pen,Stationery,4,582,85.03,49487.46
+9,Deluxe Canvas Board,Art,42,46,138.94,6391.24
+10,Basic Desk Lamp,Office,46,323,1953.74,631058.02
+11,Student Laptop Bag,Bags,32,1,1358.38,1358.38
+12,Premium Marker,Stationery,27,172,166.63,28660.36
+13,Eco Stapler,Stationery,17,88,145.39,12794.32
+14,Pro Sharpener,Stationery,8,213,262.41,55893.33
+15,Deluxe Wall Clock,Office,3,6,2706.36,16238.16
+16,Eco Travel Bag,Bags,49,4,3032.17,12128.68
+17,Eco Backpack,Bags,53,285,674.44,192215.4
+18,Pro Lunch Bag,Bags,7,43,744.35,32007.05
+19,Classic Pencil,Stationery,40,0,252.73,0.0
+20,Smart Travel Bag,Bags,57,39,811.96,31666.44
+21,Pro Desk Organizer,Office,31,362,2405.65,870845.3
+22,Eco Sketch Pad,Art,53,5,57.33,286.65
+23,Basic Backpack,Bags,49,304,2939.21,893519.84
+24,Premium Brush Set,Art,13,20,769.23,15384.6
+25,Executive Highlighter,Stationery,57,1,147.75,147.75
+26,Premium Calculator,Stationery,32,31,54.48,1688.88
+27,Student Sling Bag,Bags,7,339,1346.81,456568.59
+28,Deluxe Printer Cartridge,Office,55,77,672.79,51804.83
+29,Premium Pencil,Stationery,8,288,300.18,86451.84
+30,Student Acrylic Paint,Art,36,170,284.02,48283.4
+31,Premium Desk Lamp,Office,34,587,1091.51,640716.37
+32,Smart School Bag,Bags,48,133,2278.2,303000.6
+33,Pro Wall Clock,Office,60,193,2978.59,574867.87
+34,Premium Ruler,Stationery,5,307,6.32,1940.24
+35,Ultra Desk Lamp,Office,42,167,986.36,164722.12
+36,Classic Travel Bag,Bags,47,38,3014.9,114566.2
+37,Student Notebook,Stationery,22,164,140.98,23120.72
+38,Executive Calculator,Stationery,4,278,158.57,44082.46
+39,Deluxe Desk Lamp,Office,59,173,930.87,161040.51
+40,Deluxe Acrylic Paint,Art,20,19,125.46,2383.74
+41,Ultra Sketch Pad,Art,25,25,328.39,8209.75
+42,Deluxe Paper Ream,Office,4,354,3184.83,1127429.82
+43,Premium Pen,Stationery,21,107,12.74,1363.18
+44,Classic Backpack,Bags,51,499,3649.21,1820955.79
+45,Premium Highlighter,Stationery,39,22,277.34,6101.48
+46,Classic Pen,Stationery,8,235,183.71,43171.85
+47,Eco Water Colour Set,Art,54,99,300.23,29722.77
+48,Executive Desk Organizer,Office,37,51,941.57,48020.07
+49,Premium Laptop Bag,Bags,2,49,652.86,31990.14
+50,Smart Desk Organizer,Office,34,6,1948.87,11693.22
+51,Executive Acrylic Paint,Art,3,50,584.01,29200.5
+52,Deluxe Sketch Pad,Art,39,302,223.93,67626.86
+53,Basic Crayon Box,Art,44,0,816.39,0.0
+54,Executive Brush Set,Art,30,0,349.18,0.0
+55,Deluxe Whiteboard,Office,8,354,843.12,298464.48
+56,Ultra File Folder,Stationery,45,1,387.6,387.6
+57,Ultra Whiteboard,Office,3,406,2660.47,1080150.82
+58,Classic Calculator,Stationery,60,2,222.12,444.24
+59,Executive Paper Ream,Office,58,38,1198.87,45557.06
+60,Basic Sketch Pad,Art,13,534,462.16,246793.44
+61,Premium Whiteboard,Office,7,0,2472.18,0.0
+62,Executive Printer Cartridge,Office,48,333,1017.37,338784.21
+63,Classic Eraser,Stationery,3,62,322.66,20004.92
+64,Eco Lunch Bag,Bags,47,4,2610.64,10442.56
+65,Pro Stapler,Stationery,54,9,345.28,3107.52
+66,Smart Printer Cartridge,Office,27,37,2759.51,102101.87
+67,Ultra Paper Ream,Office,24,11,461.9,5080.9
+68,Deluxe Calculator,Stationery,27,13,364.21,4734.73
+69,Basic Glue Stick,Stationery,59,0,62.11,0.0
+70,Ultra Notebook,Stationery,41,228,102.3,23324.4
+71,Executive Crayon Box,Art,23,546,556.2,303685.2
+72,Student Backpack,Bags,13,5,1296.24,6481.2
+73,Deluxe Brush Set,Art,48,28,356.79,9990.12
+74,Smart Laptop Bag,Bags,51,173,2919.51,505075.23
+75,Deluxe Desk Organizer,Office,50,2,2344.18,4688.36
+76,Eco Eraser,Stationery,47,2,199.19,398.38
+77,Ultra Sticky Notes,Stationery,5,51,128.73,6565.23
+78,Smart Pencil,Stationery,35,43,106.76,4590.68
+79,Basic Wall Clock,Office,44,9,700.61,6305.49
+80,Student Travel Bag,Bags,22,55,3578.84,196836.2
+81,Eco Laptop Bag,Bags,49,2,3416.35,6832.7
+82,Premium School Bag,Bags,43,381,2267.32,863848.92
+83,Ultra Ruler,Stationery,46,392,390.83,153205.36
+84,Ultra Backpack,Bags,6,596,3042.16,1813127.36
+85,Smart Wall Clock,Office,18,233,1347.29,313918.57
+86,Executive Sling Bag,Bags,55,485,2375.07,1151908.95
+87,Basic Whiteboard,Office,55,141,1719.61,242465.01
+88,Smart Crayon Box,Art,41,7,163.81,1146.67
+89,Premium Canvas Board,Art,22,25,619.03,15475.75
+90,Classic Printer Cartridge,Office,14,4,2744.23,10976.92
+91,Student Canvas Board,Art,48,309,265.34,81990.06
+92,Student Sketch Pad,Art,8,362,83.59,30259.58
+93,Pro Crayon Box,Art,28,2,934.39,1868.78
+94,Student Whiteboard,Office,34,201,628.79,126386.79
+95,Student Sticky Notes,Stationery,2,497,293.18,145710.46
+96,Smart Sketch Pad,Art,50,6,570.34,3422.04
+97,Classic Notebook,Stationery,58,2,134.54,269.08
+98,Ultra Highlighter,Stationery,47,284,307.64,87369.76
+99,Executive Laptop Bag,Bags,12,452,430.12,194414.24
+100,Premium Desk Organizer,Office,4,9,1752.26,15770.34
+101,Classic Canvas Board,Art,38,8,852.83,6822.64
+102,Smart Canvas Board,Art,50,167,472.72,78944.24
+103,Premium Lunch Bag,Bags,16,7,3112.58,21788.06
+104,Smart Highlighter,Stationery,10,29,94.79,2748.91
+105,Smart Whiteboard,Office,6,391,381.45,149146.95
+106,Ultra Sharpener,Stationery,24,69,303.33,20929.77
+107,Premium Glue Stick,Stationery,7,0,53.07,0.0
+108,Student Printer Cartridge,Office,12,266,2292.44,609789.04
+109,Deluxe Sticky Notes,Stationery,39,28,383.77,10745.56
+110,Pro Notebook,Stationery,33,58,381.94,22152.52
+111,Executive File Folder,Stationery,3,388,236.4,91723.2
+112,Basic Marker,Stationery,57,365,184.37,67295.05
+113,Basic Brush Set,Art,45,23,333.91,7679.93
+114,Student Desk Organizer,Office,34,7,713.59,4995.13
+115,Pro Desk Lamp,Office,40,107,476.15,50948.05
+116,Pro Acrylic Paint,Art,40,133,475.47,63237.51
+117,Classic Acrylic Paint,Art,53,0,100.85,0.0
+118,Smart Sticky Notes,Stationery,44,0,167.33,0.0
+119,Pro Pencil,Stationery,4,314,332.97,104552.58
+120,Pro Glue Stick,Stationery,32,32,352.43,11277.76
+121,Executive Pencil,Stationery,51,460,192.6,88596.0
+122,Classic Water Colour Set,Art,17,364,603.14,219542.96
+123,Ultra School Bag,Bags,21,209,1472.32,307714.88
+124,Classic Desk Lamp,Office,45,181,439.38,79527.78
+125,Premium Eraser,Stationery,54,187,359.97,67314.39
+126,Executive Notebook,Stationery,32,2,340.54,681.08
+127,Ultra Desk Organizer,Office,27,4,1968.58,7874.32
+128,Premium Travel Bag,Bags,36,125,2412.31,301538.75
+129,Smart Sling Bag,Bags,2,470,859.82,404115.4
+130,Classic Whiteboard,Office,29,7,1113.4,7793.8
+131,Basic Lunch Bag,Bags,19,2,924.42,1848.84
+132,Pro Sketch Pad,Art,29,361,185.57,66990.77
+133,Executive Water Colour Set,Art,4,384,406.1,155942.4
+134,Premium File Folder,Stationery,53,58,211.77,12282.66
+135,Premium Paper Ream,Office,11,3,2363.08,7089.24
+136,Student Pen,Stationery,12,4,187.63,750.52
+137,Student Marker,Stationery,52,8,336.63,2693.04
+138,Smart Desk Lamp,Office,2,11,2121.64,23338.04
+139,Eco Glue Stick,Stationery,42,355,81.44,28911.2
+140,Basic Printer Cartridge,Office,21,57,1074.3,61235.1
+141,Smart Paper Ream,Office,49,11,1072.8,11800.8
+142,Classic School Bag,Bags,20,8,3751.22,30009.76
+143,Eco Ruler,Stationery,45,6,112.89,677.34
+144,Smart Marker,Stationery,22,5,130.54,652.7
+145,Pro Sling Bag,Bags,14,4,1998.78,7995.12
+146,Ultra Acrylic Paint,Art,24,1,793.69,793.69
+147,Executive Desk Lamp,Office,14,471,332.98,156833.58
+148,Smart Stapler,Stationery,11,41,306.61,12571.01
+149,Executive School Bag,Bags,37,0,2719.62,0.0
+150,Student Highlighter,Stationery,29,304,134.36,40845.44
+151,Executive Lunch Bag,Bags,52,348,3088.06,1074644.88
+152,Premium Printer Cartridge,Office,5,45,1040.61,46827.45
+153,Eco School Bag,Bags,41,41,1722.25,70612.25
+154,Deluxe Travel Bag,Bags,34,85,1559.08,132521.8
+155,Executive Marker,Stationery,24,297,155.04,46046.88
+156,Eco Printer Cartridge,Office,32,568,1738.21,987303.28
+157,Basic Laptop Bag,Bags,49,574,641.66,368312.84
+158,Classic Wall Clock,Office,11,1,2326.62,2326.62
+159,Pro Eraser,Stationery,17,2,44.8,89.6
+160,Deluxe Marker,Stationery,15,192,180.99,34750.08
+161,Student Stapler,Stationery,14,225,246.6,55485.0
+162,Classic Desk Organizer,Office,10,94,2496.53,234673.82
+163,Smart Pen,Stationery,10,109,56.97,6209.73
+164,Student Water Colour Set,Art,42,315,604.0,190260.0
+165,Smart Brush Set,Art,31,2,710.34,1420.68
+166,Eco Desk Organizer,Office,60,5,1569.88,7849.4
+167,Premium Wall Clock,Office,32,37,1223.86,45282.82
+168,Ultra Printer Cartridge,Office,42,389,2691.72,1047079.08
+169,Ultra Canvas Board,Art,59,394,700.62,276044.28
+170,Student Desk Lamp,Office,48,127,496.55,63061.85
+171,Executive Whiteboard,Office,16,12,2585.52,31026.24
+172,Ultra Wall Clock,Office,60,7,2031.43,14220.01
+173,Premium Sketch Pad,Art,25,166,94.68,15716.88
+174,Eco Pencil,Stationery,55,0,339.74,0.0
+175,Basic Travel Bag,Bags,27,8,2142.48,17139.84
+176,Eco Whiteboard,Office,12,39,2887.72,112621.08
+177,Pro Printer Cartridge,Office,45,3,862.59,2587.77
+178,Basic Calculator,Stationery,45,499,230.9,115219.1
+179,Deluxe Eraser,Stationery,32,118,300.72,35484.96
+180,Pro Travel Bag,Bags,24,300,3466.26,1039878.0
+181,Pro Water Colour Set,Art,53,337,420.1,141573.7
+182,Deluxe School Bag,Bags,54,97,737.36,71523.92
+183,Basic Eraser,Stationery,42,55,114.88,6318.4
+184,Student Lunch Bag,Bags,38,265,3286.76,870991.4
+185,Deluxe Backpack,Bags,56,182,931.29,169494.78
+186,Pro File Folder,Stationery,38,22,188.5,4147.0
+187,Pro Brush Set,Art,56,4,698.5,2794.0
+188,Premium Sharpener,Stationery,57,304,183.2,55692.8
+189,Basic Sling Bag,Bags,20,0,3117.31,0.0
+190,Eco Acrylic Paint,Art,27,344,151.51,52119.44
+191,Classic Highlighter,Stationery,13,7,231.82,1622.74
+192,Pro Pen,Stationery,19,26,90.96,2364.96
+193,Student Sharpener,Stationery,29,12,294.72,3536.64
+194,Basic Acrylic Paint,Art,55,9,841.15,7570.35
+195,Student Paper Ream,Office,4,39,2492.66,97213.74
+196,Ultra Lunch Bag,Bags,23,28,2492.5,69790.0
+197,Ultra Laptop Bag,Bags,2,44,1844.06,81138.64
+198,Eco Marker,Stationery,59,22,19.88,437.36
+199,Pro Ruler,Stationery,5,245,197.1,48289.5
+200,Premium Acrylic Paint,Art,27,0,126.84,0.0

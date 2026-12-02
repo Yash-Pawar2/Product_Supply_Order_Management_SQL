@@ -1,0 +1,61 @@
+SupplierID,SupplierName,Email,Phone,City
+1,Sunrise Wholesale,contact1@sunrisewholesale.com,9877446522,Nagpur
+2,Sunrise Enterprises,contact2@sunriseenterprises.com,9890668968,Kolhapur
+3,Deccan Industries,contact3@deccanindustries.com,9886848884,Nagpur
+4,Sahyadri Stationers,contact4@sahyadristationers.com,9869202768,Pune
+5,ABC Stationers,contact5@abcstationers.com,9820834547,Pune
+6,Shree Traders,contact6@shreetraders.com,9870351650,Pune
+7,Sahyadri Wholesale,contact7@sahyadriwholesale.com,9838215876,Mumbai
+8,Zenith Wholesale,contact8@zenithwholesale.com,9857866880,Mumbai
+9,Maratha Traders,contact9@marathatraders.com,9855686986,Pune
+10,Deccan Merchants,contact10@deccanmerchants.com,9849207934,Pune
+11,Bharat Products,contact11@bharatproducts.com,9896542925,Solapur
+12,Ganesh Distributors,contact12@ganeshdistributors.com,9813320452,Solapur
+13,Vision Wholesale,contact13@visionwholesale.com,9871884106,Mumbai
+14,Global Industries,contact14@globalindustries.com,9888613714,Nagpur
+15,Sahyadri Traders,contact15@sahyadritraders.com,9867102035,Nashik
+16,Lotus Agencies,contact16@lotusagencies.com,9863438575,Nagpur
+17,Zenith Industries,contact17@zenithindustries.com,9885698815,Nashik
+18,Maratha Merchants,contact18@marathamerchants.com,9813405927,Aurangabad
+19,Apex Products,contact19@apexproducts.com,9816561596,Solapur
+20,Maratha Traders 20,contact20@marathatraders20.com,9893524993,Mumbai
+21,Sahyadri Products,contact21@sahyadriproducts.com,9874708126,Pune
+22,Sunrise Agencies,contact22@sunriseagencies.com,9873002611,Thane
+23,Deccan Distributors,contact23@deccandistributors.com,9885134554,Mumbai
+24,Shree Merchants,contact24@shreemerchants.com,9896820486,Nashik
+25,Sahyadri Industries,contact25@sahyadriindustries.com,9868125246,Pune
+26,Shree Distributors,contact26@shreedistributors.com,9811245123,Pune
+27,Metro Stationers,contact27@metrostationers.com,9871502247,Nagpur
+28,Sahyadri Wholesale 28,contact28@sahyadriwholesale28.com,9836821744,Pune
+29,Sahyadri Agencies,contact29@sahyadriagencies.com,9878621065,Ahmednagar
+30,Sahyadri Industries 30,contact30@sahyadriindustries30.com,9884871749,Satara
+31,XYZ Distributors,contact31@xyzdistributors.com,9852500997,Nashik
+32,Sunrise Agencies 32,contact32@sunriseagencies32.com,9879145394,Pune
+33,Bharat Products 33,contact33@bharatproducts33.com,9867146759,Thane
+34,Sahyadri Traders 34,contact34@sahyadritraders34.com,9897046671,Pune
+35,Sahyadri Wholesale 35,contact35@sahyadriwholesale35.com,9822973827,Pune
+36,Nova Products,contact36@novaproducts.com,9870316750,Pune
+37,Global Suppliers,contact37@globalsuppliers.com,9870563108,Aurangabad
+38,Deccan Traders,contact38@deccantraders.com,9891890761,Pune
+39,Apex Traders,contact39@apextraders.com,9893359230,Pune
+40,Deccan Distributors 40,contact40@deccandistributors40.com,9899721481,Ahmednagar
+41,Vision Products,contact41@visionproducts.com,9810688684,Mumbai
+42,Ganesh Stationers,contact42@ganeshstationers.com,9876033634,Solapur
+43,Metro Merchants,contact43@metromerchants.com,9839920845,Nashik
+44,Ganesh Products,contact44@ganeshproducts.com,9890280510,Solapur
+45,Maratha Distributors,contact45@marathadistributors.com,9821332433,Mumbai
+46,Prime Products,contact46@primeproducts.com,9888655506,Pune
+47,Maratha Industries,contact47@marathaindustries.com,9862399581,Pune
+48,Maratha Enterprises,contact48@marathaenterprises.com,9860466696,Pune
+49,Sunrise Industries,contact49@sunriseindustries.com,9819856055,Pune
+50,Vision Wholesale 50,contact50@visionwholesale50.com,9813461507,Pune
+51,Maratha Agencies,contact51@marathaagencies.com,9853991209,Solapur
+52,Shree Agencies,contact52@shreeagencies.com,9853760716,Pune
+53,Sahyadri Agencies 53,contact53@sahyadriagencies53.com,9886721298,Kolhapur
+54,Prime Products 54,contact54@primeproducts54.com,9889357819,Nagpur
+55,Royal Industries,contact55@royalindustries.com,9893663689,Mumbai
+56,Bharat Stationers,contact56@bharatstationers.com,9841316553,Satara
+57,Global Merchants,contact57@globalmerchants.com,9863573955,Pune
+58,Royal Products,contact58@royalproducts.com,9816071552,Kolhapur
+59,Deccan Suppliers,contact59@deccansuppliers.com,9870642368,Ahmednagar
+60,Royal Agencies,contact60@royalagencies.com,9812747414,Pune
